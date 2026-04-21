@@ -1,0 +1,25 @@
+{
+  "name": "rentershield-mcp",
+  "version": "0.1.0",
+  "description": "Reference MCP server for lease analysis. Published route structure; bring your own auth store and analyzer.",
+  "type": "module",
+  "main": "src/route.ts",
+  "license": "MPL-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/justack-ai/rentershield-mcp"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "legaltech",
+    "access-to-justice",
+    "lease",
+    "tenancy"
+  ],
+  "peerDependencies": {
+    "mcp-handler": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  }
+}
